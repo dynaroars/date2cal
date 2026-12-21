@@ -10,8 +10,7 @@ mkdir -p zip
 if [ -f "$PLUGIN_ZIP_NAME" ]; then
     rm "$PLUGIN_ZIP_NAME"
 fi
-zip -r $PLUGIN_ZIP_NAME ./ -x ".*" "*/.*" "venv" "node_modules/*" "scripts/*" "zip/*" "tests/*" \
-    "package.json" "package-lock.json" "claude.md" "ARCHITECTURE.md" "BUILD.md"
+zip -r "$PLUGIN_ZIP_NAME" manifest.json _locales images src experiments dependencies/chrono-en.js README.md LICENCE -x "*/.*"
 
 echo $PLUGIN_ZIP_NAME
 cp "$PLUGIN_ZIP_NAME" "zip/date2cal-${PLUGIN_VERSION}.xpi"

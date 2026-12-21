@@ -14,6 +14,17 @@ Dec 1") and video-call links (Zoom/Teams/Meet/Webex), and has an options page
 for the default calendar, default event length, date order (MDY/DMY), and
 whether a bare hour like "at 4" means 4 PM.
 
+## Install or update on Linux
+
+Close Thunderbird and run `./install.sh` from this directory.
+The script builds Date2Cal, starts Thunderbird headlessly, installs and enables the add-on, and closes Thunderbird.
+It requires Node.js, npm, Python 3.9+, jq, and zip.
+It detects native and Flatpak profiles and lists the choices if you have several.
+To choose a profile, run `./install.sh /path/to/profile`.
+
+Date2Cal sets no minimum or maximum Thunderbird version.
+It needs Manifest V3 and uses Thunderbird’s internal calendar APIs, which can change between releases.
+
 [![Screenshot 1](images/screenshots/screenshot-1.png)](images/screenshots/screenshot-1.png)
 [![Screenshot 2](images/screenshots/screenshot-2.png)](images/screenshots/screenshot-2.png)
 

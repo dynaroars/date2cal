@@ -10,9 +10,7 @@
   },
   "browser_specific_settings": {
     "gecko": {
-      "id": "date2cal@roars.dev",
-      "strict_min_version": "137.0",
-      "strict_max_version": "156.*"
+      "id": "date2cal@roars.dev"
     }
   },
   "message_display_action": {
