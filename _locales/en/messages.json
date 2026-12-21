@@ -11,10 +11,6 @@
         "message": "Create event from email",
         "description": "Tooltip on the message-toolbar button."
     },
-    "composeActionTitle": {
-        "message": "Edit in vmacs",
-        "description": "Tooltip on the compose-toolbar button."
-    },
     "contextMenuCreateEvent": {
         "message": "Create event from selection",
         "description": "Right-click context menu item shown when text is selected in a message."
@@ -62,18 +58,6 @@
     "optionsBusinessHoursLabel": {
         "message": "Assume PM for a bare hour like “at 4”",
         "description": "Options page: label for the business-hours-meridiem checkbox."
-    },
-    "optionsExternalEditorLabel": {
-        "message": "External compose editor command",
-        "description": "Options page: label for the external compose editor command."
-    },
-    "optionsExternalEditorHint": {
-        "message": "Temp file path is appended automatically (or use {file} to place it explicitly). Shortcut: Ctrl+Shift+E.",
-        "description": "Options page: hint under the external compose editor command."
-    },
-    "optionsAutoOpenEditorLabel": {
-        "message": "Automatically open external editor for new compose windows",
-        "description": "Options page: checkbox to auto-open the external editor on compose."
     },
     "optionsSaved": {
 

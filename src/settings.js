@@ -9,8 +9,6 @@ export const SETTINGS_DEFAULTS = {
     defaultCalendarId: null,
     defaultDurationMinutes: 60,
     businessHoursMeridiem: true,
-    externalEditorCommand: '~/.local/bin/vex -i vmacs -- ~/.local/bin/vmacs',
-    autoOpenExternalEditor: false,
 }
 
 export async function getSettings() {

@@ -11,7 +11,7 @@ body {
         background: #2b2a33;
         color: #fbfbfe;
     }
-    select, input[type="number"], input[type="text"] {
+    select, input[type="number"] {
         background: #42414d;
         color: #fbfbfe;
         border-color: #5b5b66;
@@ -45,7 +45,7 @@ h1 {
     gap: 8px;
 }
 
-select, input[type="number"], input[type="text"] {
+select, input[type="number"] {
     width: 100%;
     box-sizing: border-box;
     padding: 6px 8px;
