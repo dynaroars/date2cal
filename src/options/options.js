@@ -10,6 +10,8 @@ const dateOrderSelect = document.getElementById('date-order')
 const calendarSelect = document.getElementById('calendar-select')
 const defaultDurationInput = document.getElementById('default-duration')
 const businessHoursMeridiemCheckbox = document.getElementById('business-hours-meridiem')
+const externalEditorCommandInput = document.getElementById('external-editor-command')
+const autoOpenExternalEditorCheckbox = document.getElementById('auto-open-external-editor')
 const saveStatus = document.getElementById('save-status')
 
 let saveStatusTimer = null
@@ -52,6 +54,8 @@ async function init() {
     dateOrderSelect.value = settings.defaultDateOrder
     defaultDurationInput.value = settings.defaultDurationMinutes
     businessHoursMeridiemCheckbox.checked = settings.businessHoursMeridiem
+    externalEditorCommandInput.value = settings.externalEditorCommand
+    autoOpenExternalEditorCheckbox.checked = settings.autoOpenExternalEditor
     await populateCalendars(settings.defaultCalendarId)
 
     dateOrderSelect.addEventListener('change', () => save('defaultDateOrder', dateOrderSelect.value))
@@ -65,6 +69,16 @@ async function init() {
 
     businessHoursMeridiemCheckbox.addEventListener('change', () => {
         save('businessHoursMeridiem', businessHoursMeridiemCheckbox.checked)
+    })
+
+    externalEditorCommandInput.addEventListener('change', () => {
+        const value = externalEditorCommandInput.value.trim()
+        if (!value) return
+        save('externalEditorCommand', value)
+    })
+
+    autoOpenExternalEditorCheckbox.addEventListener('change', () => {
+        save('autoOpenExternalEditor', autoOpenExternalEditorCheckbox.checked)
     })
 }
 

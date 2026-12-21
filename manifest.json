@@ -25,11 +25,31 @@
       }
     ]
   },
+  "compose_action": {
+    "default_title": "__MSG_composeActionTitle__",
+    "default_icon": "images/editor-light.svg",
+    "theme_icons": [
+      {
+        "light": "images/editor-dark.svg",
+        "dark": "images/editor-light.svg",
+        "size": 16
+      }
+    ]
+  },
+  "commands": {
+    "_execute_compose_action": {
+      "suggested_key": {
+        "default": "Ctrl+Shift+E"
+      },
+      "description": "__MSG_composeActionTitle__"
+    }
+  },
   "background": {
     "scripts": [
       "src/background/content-script-injector.js",
       "src/background/message-router.js",
-      "src/background/context-menu.js"
+      "src/background/context-menu.js",
+      "src/background/external-editor.js"
     ],
     "type": "module"
   },
@@ -40,6 +60,7 @@
   },
   "permissions": [
     "messagesRead",
+    "compose",
     "scripting",
     "storage",
     "menus"
@@ -104,6 +125,20 @@
           [
             "calendar",
             "timezones"
+          ]
+        ]
+      }
+    },
+    "external_editor": {
+      "schema": "experiments/external-editor/schema/editor.json",
+      "parent": {
+        "scopes": [
+          "addon_parent"
+        ],
+        "script": "experiments/external-editor/parent/editor.js",
+        "paths": [
+          [
+            "externalEditor"
           ]
         ]
       }
